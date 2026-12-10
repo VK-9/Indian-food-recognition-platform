@@ -1,5 +1,4 @@
 # SVL-02 – Investigate the Technical Approach
-
 ## 1. Technology Used
 
 - **Programming Language:** Python
