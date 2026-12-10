@@ -98,6 +98,24 @@ The application should communicate traditional food tasir carefully and transpar
 
 The application should present tasir as tradition-specific information with its supporting context, rather than assigning one universal hot or cold label to every food.
 
+### Quiz Question and Response Display
+
+**Suggested question:**
+"In your family or regional food tradition, how is this food commonly described?"
+
+**Response options:**
+- Garam (hot)
+- Thanda (cold)
+- Depends on preparation
+- Not sure
+
+**How responses should be displayed:**
+User responses should be labelled as "User-reported beliefs" and should not be presented as verified traditional classifications.
+
+A separate source-based information section should show the reported classification, tradition or region, source reference, and preparation context where available. If no reliable classification is found, display "No verified classification found in the reviewed sources."
+
+If sources disagree or classification depends on preparation, clearly display that uncertainty instead of showing one universal answer.
+
 ## 7. References
 
 1. **Caraka Samhita – Sutrasthana, Chapter 27:** Classical descriptions of food and pulse properties, including references to *mudga*, *caṇaka*, *Rajamāṣa*, wheat and flattened rice.
