@@ -287,7 +287,6 @@ def analyze():
         Identify the food visible in this image.
 
         Return these details in simple, short lines:
-
         Food: Main food name
         Other items: Other visible food items
         Category: Food category
