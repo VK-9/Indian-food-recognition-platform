@@ -1,7 +1,7 @@
 # SVL-03 - Initial Food Image Input and Result Flow
 
 ## 1. Objective
-
+ 
 The objective of this task was to develop an initial food image input and recognition flow for the Indian Food Recognition application.
 
 The application allows users to upload food images and receive AI-generated food information.
