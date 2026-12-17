@@ -6,7 +6,7 @@ The objective of this task is to build an initial application flow that accepts 
 
 ## 2. Technology Used
 
-- **Programming Language:** Python
+- **Programming Language:** Python,HTML
 - **Backend Framework:** Flask
 - **AI Model:** Gemini 3.8 Flash
 - **AI Service:** Google Gemini API
@@ -52,7 +52,6 @@ The application displays the following information:
 - Cooking Method
 - Visible Ingredients
 - Estimated Portion Size
-- Confidence Level
 - Uncertainty Notes
 
 ## 6. Application Screenshot
@@ -118,23 +117,39 @@ The following screenshot shows the initial interface of the food recognition app
 
 Exact calories and nutritional values cannot be confirmed from an image alone. Therefore, the application does not provide unverified exact nutrition information.
 
+
+
 ## 9. Current Limitations
 
 - Similar-looking food items may be difficult to identify correctly.
 - Recognition results may vary depending on image quality.
 - Exact ingredient quantities and food weight cannot be confirmed from an image alone.
 - Internet connection and a valid Gemini API key are required.
-- Camera support may depend on the browser and device.
+- - **Camera Input:** The current prototype supports image upload only. Camera capture functionality has not been implemented yet and may be considered for future improvements.
 
 ## 10. Run Instructions
 
-1. Open the project in Visual Studio Code.
-2. Install the required Python packages using `requirements.txt`.
-3. Create a `.env` file in the project root.
-4. Add the Gemini API key and model configuration.
-5. Run the application using:
+1. **Open Project:** Open the `Indian-food-recognition-platform` folder in Visual Studio Code.
 
- -- python docs/research/src/app.py
+2. **Configure API Key:** Create a `.env` file in the project root directory and add the following details:
+
+   `GEMINI_API_KEY=your_gemini_api_key_here`
+
+   `GEMINI_MODEL=gemini-3.8-flash`
+
+3. **Open Terminal:** Open the VS Code terminal from the project root directory.
+
+4. **Run Application:** Execute the following command:
+
+   `python docs/research/src/app.py`
+
+5. **Open in Browser:** After the Flask server starts, visit:
+
+   `http://127.0.0.1:5000`
+
+6. **Upload Image:** Select a food image, upload it, and wait for the AI-generated recognition result.
+
+**Note:** A valid Gemini API key and an active internet connection are required. The `.env` file must not be committed to GitHub.
 ## 11. References
 
 ### Image Sources
