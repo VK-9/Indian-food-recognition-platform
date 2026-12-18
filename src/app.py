@@ -20,7 +20,7 @@ ALLOWED_FORMATS = {
     "WEBP": "image/webp"
 }
 
-MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 HTML = """
 <!DOCTYPE html>
